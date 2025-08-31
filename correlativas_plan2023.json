@@ -1,0 +1,580 @@
+{
+  "materias_obligatorias": [
+    {
+      "anio": 1,
+      "nombre": "Análisis Matemático I",
+      "regulares": [],
+      "aprobadas": []
+    },
+    {
+      "anio": 1,
+      "nombre": "Álgebra y Geometría Analítica",
+      "regulares": [],
+      "aprobadas": []
+    },
+    {
+      "anio": 1,
+      "nombre": "Física I",
+      "regulares": [],
+      "aprobadas": []
+    },
+    {
+      "anio": 1,
+      "nombre": "Inglés I",
+      "regulares": [],
+      "aprobadas": []
+    },
+    {
+      "anio": 1,
+      "nombre": "Lógica y Estructuras Discretas",
+      "regulares": [],
+      "aprobadas": []
+    },
+    {
+      "anio": 1,
+      "nombre": "Algoritmo y Estructura de Datos",
+      "regulares": [],
+      "aprobadas": []
+    },
+    {
+      "anio": 1,
+      "nombre": "Arquitectura de Computadoras",
+      "regulares": [],
+      "aprobadas": []
+    },
+    {
+      "anio": 1,
+      "nombre": "Sistemas y Procesos de Negocios",
+      "regulares": [],
+      "aprobadas": []
+    },
+    {
+      "anio": 2,
+      "nombre": "Análisis Matemático II",
+      "regulares": [
+        1,
+        2
+      ],
+      "aprobadas": []
+    },
+    {
+      "anio": 2,
+      "nombre": "Física II",
+      "regulares": [
+        1,
+        3
+      ],
+      "aprobadas": []
+    },
+    {
+      "anio": 2,
+      "nombre": "Inglés II",
+      "regulares": [
+        4
+      ],
+      "aprobadas": []
+    },
+    {
+      "anio": 2,
+      "nombre": "Ingeniería y Sociedad",
+      "regulares": [],
+      "aprobadas": []
+    },
+    {
+      "anio": 2,
+      "nombre": "Sintaxis y Semántica de los Lenguajes",
+      "regulares": [
+        5,
+        6
+      ],
+      "aprobadas": []
+    },
+    {
+      "anio": 2,
+      "nombre": "Paradigmas de Programación",
+      "regulares": [
+        5,
+        6
+      ],
+      "aprobadas": []
+    },
+    {
+      "anio": 2,
+      "nombre": "Sistemas Operativos",
+      "regulares": [
+        7
+      ],
+      "aprobadas": []
+    },
+    {
+      "anio": 2,
+      "nombre": "Análisis de Sistemas de Información",
+      "regulares": [
+        6,
+        8
+      ],
+      "aprobadas": []
+    },
+    {
+      "anio": 2,
+      "nombre": "Probabilidad y Estadística",
+      "regulares": [
+        1,
+        2
+      ],
+      "aprobadas": []
+    },
+    {
+      "anio": 3,
+      "nombre": "Economía",
+      "regulares": [],
+      "aprobadas": [
+        1,
+        2
+      ]
+    },
+    {
+      "anio": 3,
+      "nombre": "Base de Datos",
+      "regulares": [
+        13,
+        16
+      ],
+      "aprobadas": [
+        5,
+        6
+      ]
+    },
+    {
+      "anio": 3,
+      "nombre": "Desarrollo de Software",
+      "regulares": [
+        14,
+        16
+      ],
+      "aprobadas": [
+        5,
+        6
+      ]
+    },
+    {
+      "anio": 3,
+      "nombre": "Comunicación de Datos",
+      "regulares": [],
+      "aprobadas": [
+        3,
+        7
+      ]
+    },
+    {
+      "anio": 3,
+      "nombre": "Análisis Numérico",
+      "regulares": [
+        9
+      ],
+      "aprobadas": [
+        1,
+        2
+      ]
+    },
+    {
+      "anio": 3,
+      "nombre": "Diseño de Sistemas de Información",
+      "regulares": [
+        14,
+        16
+      ],
+      "aprobadas": [
+        4,
+        6,
+        8
+      ]
+    },
+    {
+      "anio": 3,
+      "nombre": "Seminario Integrador (Analista)",
+      "regulares": [
+        16
+      ],
+      "aprobadas": [
+        6,
+        8,
+        13,
+        14
+      ]
+    },
+    {
+      "anio": 4,
+      "nombre": "Legislación",
+      "regulares": [
+        11
+      ],
+      "aprobadas": []
+    },
+    {
+      "anio": 4,
+      "nombre": "Ingeniería y Calidad de Software",
+      "regulares": [
+        19,
+        20,
+        23
+      ],
+      "aprobadas": [
+        13,
+        14
+      ]
+    },
+    {
+      "anio": 4,
+      "nombre": "Redes de Datos",
+      "regulares": [
+        15,
+        21
+      ],
+      "aprobadas": []
+    },
+    {
+      "anio": 4,
+      "nombre": "Investigación Operativa",
+      "regulares": [
+        17,
+        22
+      ],
+      "aprobadas": []
+    },
+    {
+      "anio": 4,
+      "nombre": "Simulación",
+      "regulares": [
+        17
+      ],
+      "aprobadas": [
+        9
+      ]
+    },
+    {
+      "anio": 4,
+      "nombre": "Tecnologías para la Automatización",
+      "regulares": [
+        10,
+        22
+      ],
+      "aprobadas": [
+        9
+      ]
+    },
+    {
+      "anio": 4,
+      "nombre": "Administración de Sistemas de Información",
+      "regulares": [
+        18,
+        23
+      ],
+      "aprobadas": [
+        16
+      ]
+    },
+    {
+      "anio": 5,
+      "nombre": "Inteligencia Artificial",
+      "regulares": [
+        28
+      ],
+      "aprobadas": [
+        17,
+        22
+      ]
+    },
+    {
+      "anio": 5,
+      "nombre": "Ciencia de Datos",
+      "regulares": [
+        28
+      ],
+      "aprobadas": [
+        17,
+        19
+      ]
+    },
+    {
+      "anio": 5,
+      "nombre": "Sistemas de Gestión",
+      "regulares": [
+        18,
+        27
+      ],
+      "aprobadas": [
+        23
+      ]
+    },
+    {
+      "anio": 5,
+      "nombre": "Gestión Gerencial",
+      "regulares": [
+        24,
+        30
+      ],
+      "aprobadas": [
+        18
+      ]
+    },
+    {
+      "anio": 5,
+      "nombre": "Seguridad en los Sistemas de Información",
+      "regulares": [
+        26,
+        30
+      ],
+      "aprobadas": [
+        20,
+        21
+      ]
+    },
+    {
+      "anio": 5,
+      "nombre": "Proyecto Final",
+      "regulares": [
+        25,
+        26,
+        30
+      ],
+      "aprobadas": [
+        12,
+        20,
+        23
+      ]
+    }
+  ],
+  "electivas": [
+    {
+      "nombre": "Backend de Aplicaciones",
+      "anio": 3,
+      "regulares": [
+        14,
+        13
+      ],
+      "aprobadas": [
+        6
+      ],
+      "creditos": 4
+    },
+    {
+      "nombre": "Green Software",
+      "anio": 4,
+      "regulares": [
+        20,
+        19
+      ],
+      "aprobadas": [
+        14,
+        13
+      ],
+      "creditos": 3
+    },
+    {
+      "nombre": "Gestión Industrial de la Producción",
+      "anio": 4,
+      "regulares": [
+        19
+      ],
+      "aprobadas": [
+        8,
+        16
+      ],
+      "creditos": 3
+    },
+    {
+      "nombre": "Gestión de la Mejora de los Procesos",
+      "anio": 4,
+      "regulares": [
+        19
+      ],
+      "aprobadas": [
+        8,
+        16
+      ],
+      "creditos": 3
+    },
+    {
+      "nombre": "Desarrollo y Operaciones devOPS",
+      "anio": 4,
+      "regulares": [
+        19,
+        20
+      ],
+      "aprobadas": [
+        14,
+        13
+      ],
+      "creditos": 3
+    },
+    {
+      "nombre": "Desarrollo de Aplicaciones Con Objetos",
+      "anio": 4,
+      "regulares": [
+        13
+      ],
+      "aprobadas": [
+        6
+      ],
+      "creditos": 3
+    },
+    {
+      "nombre": "Comunicación Multimedial en el Desarrollo de Sistemas de Información",
+      "anio": 4,
+      "regulares": [
+        19
+      ],
+      "aprobadas": [
+        8,
+        16
+      ],
+      "creditos": 3
+    },
+    {
+      "nombre": "Arquitectura de Software",
+      "anio": 4,
+      "regulares": [
+        19,
+        20
+      ],
+      "aprobadas": [
+        14,
+        13
+      ],
+      "creditos": 3
+    },
+    {
+      "nombre": "Desarrollo de Tecnología Blockchain",
+      "anio": 5,
+      "regulares": [
+        26,
+        19
+      ],
+      "aprobadas": [
+        14,
+        20
+      ],
+      "creditos": 3
+    },
+    {
+      "nombre": "Creatividad e Innovación en Ingeniería",
+      "anio": 5,
+      "regulares": [
+        30
+      ],
+      "aprobadas": [
+        20
+      ],
+      "creditos": 3
+    },
+    {
+      "nombre": "Auditorías de Si/Ti",
+      "anio": 5,
+      "regulares": [
+        30
+      ],
+      "aprobadas": [
+        20
+      ],
+      "creditos": 3
+    },
+    {
+      "nombre": "Gerenciamiento Estratégico",
+      "anio": 5,
+      "regulares": [
+        30
+      ],
+      "aprobadas": [
+        20
+      ],
+      "creditos": 3
+    },
+    {
+      "nombre": "Consultoría en Negocios Digitales",
+      "anio": 5,
+      "regulares": [
+        30
+      ],
+      "aprobadas": [
+        20
+      ],
+      "creditos": 3
+    },
+    {
+      "nombre": "Emprendimientos Tecnológicos",
+      "anio": 5,
+      "regulares": [
+        30
+      ],
+      "aprobadas": [
+        16,
+        19
+      ],
+      "creditos": 3
+    },
+    {
+      "nombre": "Decisiones en Escenarios Complejos",
+      "anio": 5,
+      "regulares": [
+        27
+      ],
+      "aprobadas": [
+        19
+      ],
+      "creditos": 3
+    },
+    {
+      "nombre": "Testing de Software",
+      "anio": 5,
+      "regulares": [
+        25
+      ],
+      "aprobadas": [
+        19,
+        20
+      ],
+      "creditos": 3
+    },
+    {
+      "nombre": "Seguridad en el Desarrollo de Software",
+      "anio": 5,
+      "regulares": [
+        26,
+        19
+      ],
+      "aprobadas": [
+        20,
+        8
+      ],
+      "creditos": 3
+    },
+    {
+      "nombre": "Integración de Aplicaciones en Entorno Web",
+      "anio": 5,
+      "regulares": [
+        26,
+        19
+      ],
+      "aprobadas": [
+        19,
+        20
+      ],
+      "creditos": 3
+    },
+    {
+      "nombre": "Ingeniería de Software de Fuentes Abiertas/Libres",
+      "anio": 5,
+      "regulares": [
+        19,
+        20,
+        26
+      ],
+      "aprobadas": [
+        13,
+        14
+      ],
+      "creditos": 3
+    }
+  ]
+}
